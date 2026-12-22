@@ -163,4 +163,4 @@ MIT — see [LICENSE](LICENSE).
 
 ## Disclaimer
 
-NyxVAPT is an academic and research-oriented local assessment workbench. Always obtain proper authorisation before scanning any system you do not own. The author accept no liability for misuse.
+NyxVAPT is an academic and research-oriented local assessment workbench. Always obtain proper authorisation before scanning any system you do not own. The author accepts no liability for misuse.
