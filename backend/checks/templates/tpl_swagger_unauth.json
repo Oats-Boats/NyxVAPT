@@ -1,0 +1,20 @@
+{
+  "id": "tpl_swagger_unauth",
+  "name": "Unauthenticated Swagger/OpenAPI",
+  "type": "passive",
+  "severity": "Medium",
+  "owasp_category": "A05:2021 - Security Misconfiguration",
+  "cwe_id": "CWE-200",
+  "description": "Swagger or OpenAPI documentation is publicly accessible.",
+  "remediation": "Require authentication for API documentation endpoints.",
+  "match": {
+    "status_codes": [
+      200
+    ],
+    "body_contains": [
+      "swagger-ui",
+      "\"openapi\":",
+      "\"swagger\":"
+    ]
+  }
+}

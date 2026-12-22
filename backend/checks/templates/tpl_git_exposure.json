@@ -1,0 +1,23 @@
+{
+  "id": "tpl_git_exposure",
+  "name": "Exposed .git Directory",
+  "type": "passive",
+  "severity": "High",
+  "owasp_category": "A05:2021 - Security Misconfiguration",
+  "cwe_id": "CWE-538",
+  "description": "Git metadata is publicly accessible.",
+  "remediation": "Deny access to .git/ and remove the directory from the web root.",
+  "match": {
+    "status_codes": [
+      200
+    ],
+    "body_contains": [
+      "ref: refs/",
+      "[core]"
+    ],
+    "exclude_body_contains": [
+      "<html",
+      "<!doctype"
+    ]
+  }
+}

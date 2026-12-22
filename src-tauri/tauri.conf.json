@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "NyxVAPT",
+  "version": "1.0.0",
+  "identifier": "com.local.aegisvapt",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "NyxVAPT",
+        "width": 1280,
+        "height": 820,
+        "transparent": false
+      }
+    ]
+  }
+}

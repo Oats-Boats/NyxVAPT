@@ -1,0 +1,16 @@
+{
+  "id": "tpl_directory_listing",
+  "name": "Directory Listing Enabled",
+  "type": "passive",
+  "severity": "Low",
+  "owasp_category": "A05:2021 - Security Misconfiguration",
+  "cwe_id": "CWE-548",
+  "description": "Directory listing appears enabled.",
+  "remediation": "Disable directory indexing.",
+  "match": {
+    "body_contains": [
+      "Index of /",
+      "Directory listing for"
+    ]
+  }
+}

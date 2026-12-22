@@ -1,0 +1,19 @@
+{
+  "id": "tpl_phpinfo",
+  "name": "phpinfo() Exposure",
+  "type": "passive",
+  "severity": "Medium",
+  "owasp_category": "A05:2021 - Security Misconfiguration",
+  "cwe_id": "CWE-200",
+  "description": "phpinfo() page is accessible.",
+  "remediation": "Remove or restrict phpinfo() pages in production.",
+  "match": {
+    "status_codes": [
+      200
+    ],
+    "body_contains": [
+      "<title>phpinfo()</title>",
+      "<tr><td class=\"e\">System </td>"
+    ]
+  }
+}

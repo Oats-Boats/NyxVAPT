@@ -1,0 +1,16 @@
+{
+  "id": "tpl_graphql_introspection",
+  "name": "GraphQL Introspection Enabled",
+  "type": "passive",
+  "severity": "Low",
+  "owasp_category": "A05:2021 - Security Misconfiguration",
+  "cwe_id": "CWE-200",
+  "description": "GraphQL introspection appears enabled.",
+  "remediation": "Disable introspection in production.",
+  "match": {
+    "body_contains": [
+      "__schema",
+      "__type"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "tpl_wp_config",
+  "name": "WordPress wp-config Exposure Indicator",
+  "type": "passive",
+  "severity": "High",
+  "owasp_category": "A05:2021 - Security Misconfiguration",
+  "cwe_id": "CWE-538",
+  "description": "Possible exposure of WordPress configuration.",
+  "remediation": "Ensure wp-config.php is not web-accessible.",
+  "match": {
+    "status_codes": [
+      200
+    ],
+    "body_contains": [
+      "define('DB_NAME'",
+      "define(\"DB_NAME\"",
+      "$table_prefix"
+    ],
+    "exclude_body_contains": [
+      "<html",
+      "<!doctype"
+    ]
+  }
+}

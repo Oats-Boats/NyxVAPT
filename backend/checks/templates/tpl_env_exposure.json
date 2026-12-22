@@ -1,0 +1,24 @@
+{
+  "id": "tpl_env_exposure",
+  "name": "Exposed .env File",
+  "type": "passive",
+  "severity": "High",
+  "owasp_category": "A05:2021 - Security Misconfiguration",
+  "cwe_id": "CWE-538",
+  "description": "The .env file is publicly accessible and may contain secrets.",
+  "remediation": "Block access to .env at the web server or reverse proxy. Never serve environment files.",
+  "match": {
+    "status_codes": [
+      200
+    ],
+    "body_contains": [
+      "DB_PASSWORD=",
+      "SECRET_KEY=",
+      "AWS_SECRET_ACCESS_KEY="
+    ],
+    "exclude_body_contains": [
+      "<html",
+      "<!doctype"
+    ]
+  }
+}

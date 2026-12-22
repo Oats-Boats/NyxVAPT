@@ -1,0 +1,14 @@
+{
+  "id": "tpl_example_debug_header",
+  "name": "Debug Header Exposure",
+  "type": "passive",
+  "severity": "Low",
+  "owasp_category": "A05:2021 - Security Misconfiguration",
+  "cwe_id": "CWE-200",
+  "description": "A debug or development header was observed in the response.",
+  "remediation": "Remove debug headers (e.g. X-Debug-Token, X-Debug-Token-Link) from production responses.",
+  "match": {
+    "header_present": ["x-debug-token", "x-debug-token-link"],
+    "status_codes": [200, 301, 302, 401, 403]
+  }
+}

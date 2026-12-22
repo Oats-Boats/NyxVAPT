@@ -1,0 +1,22 @@
+{
+  "id": "tpl_admin_panel",
+  "name": "Common Admin Panel Detected",
+  "type": "passive",
+  "severity": "Info",
+  "owasp_category": "A05:2021 - Security Misconfiguration",
+  "cwe_id": "CWE-200",
+  "description": "Response body matches a common administrative panel interface signature.",
+  "remediation": "Protect administrative interfaces with strong authentication and network restrictions.",
+  "match": {
+    "status_codes": [
+      200
+    ],
+    "body_contains": [
+      "<title>admin",
+      "django administration",
+      "phpmyadmin",
+      "wp-admin",
+      "admin login"
+    ]
+  }
+}

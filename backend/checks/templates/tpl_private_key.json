@@ -1,0 +1,16 @@
+{
+  "id": "tpl_private_key",
+  "name": "Private Key Material in Response",
+  "type": "passive",
+  "severity": "Critical",
+  "owasp_category": "A02:2021 - Cryptographic Failures",
+  "cwe_id": "CWE-321",
+  "description": "Response contains private key material.",
+  "remediation": "Remove private keys from any web-accessible location.",
+  "match": {
+    "body_contains": [
+      "BEGIN RSA PRIVATE KEY",
+      "BEGIN PRIVATE KEY"
+    ]
+  }
+}

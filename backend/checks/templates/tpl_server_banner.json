@@ -1,0 +1,15 @@
+{
+  "id": "tpl_server_banner",
+  "name": "Detailed Server Banner",
+  "type": "passive",
+  "severity": "Low",
+  "owasp_category": "A05:2021 - Security Misconfiguration",
+  "cwe_id": "CWE-200",
+  "description": "Server header reveals detailed version information.",
+  "remediation": "Suppress or minimize the Server header.",
+  "match": {
+    "header_regex": {
+      "server": ".*/\\d"
+    }
+  }
+}

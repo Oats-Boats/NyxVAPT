@@ -1,0 +1,18 @@
+{
+  "id": "tpl_debug_headers",
+  "name": "Debug / Profiler Headers Exposed",
+  "type": "passive",
+  "severity": "Low",
+  "owasp_category": "A05:2021 - Security Misconfiguration",
+  "cwe_id": "CWE-215",
+  "description": "HTTP response exposes framework debugging or profiler headers (e.g. X-Debug-Token, X-Debug-Token-Link, X-Laravel-Debug).",
+  "remediation": "Disable debug/profiler middleware in production environments and strip diagnostic headers at the reverse proxy.",
+  "match": {
+    "header_present": [
+      "x-debug-token",
+      "x-debug-token-link",
+      "x-symfony-cache",
+      "x-laravel-debug"
+    ]
+  }
+}

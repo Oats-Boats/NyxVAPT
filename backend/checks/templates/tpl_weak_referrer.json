@@ -1,0 +1,15 @@
+{
+  "id": "tpl_weak_referrer",
+  "name": "Weak or Missing Referrer-Policy",
+  "type": "passive",
+  "severity": "Info",
+  "owasp_category": "A05:2021 - Security Misconfiguration",
+  "cwe_id": "CWE-693",
+  "description": "Referrer-Policy header is absent from the HTTP response.",
+  "remediation": "Set Referrer-Policy to strict-origin-when-cross-origin or stricter.",
+  "match": {
+    "header_missing": [
+      "referrer-policy"
+    ]
+  }
+}

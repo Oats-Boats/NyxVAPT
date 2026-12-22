@@ -1,0 +1,26 @@
+{
+  "id": "tpl_ds_store_exposure",
+  "name": "Exposed macOS .DS_Store Metadata File",
+  "type": "active",
+  "severity": "Medium",
+  "owasp_category": "A05:2021 - Security Misconfiguration",
+  "cwe_id": "CWE-538",
+  "description": "Publicly accessible /.DS_Store file can leak internal directory listings and file names.",
+  "remediation": "Remove .DS_Store files from deployment artifacts and block dotfile access in web server rules.",
+  "active_probe": {
+    "method": "GET",
+    "path": "/.DS_Store"
+  },
+  "match": {
+    "status_codes": [
+      200
+    ],
+    "body_contains": [
+      "Bud1"
+    ],
+    "exclude_body_contains": [
+      "<html",
+      "<!doctype"
+    ]
+  }
+}

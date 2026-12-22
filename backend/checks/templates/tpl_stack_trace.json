@@ -1,0 +1,17 @@
+{
+  "id": "tpl_stack_trace",
+  "name": "Stack Trace in Response",
+  "type": "passive",
+  "severity": "Medium",
+  "owasp_category": "A05:2021 - Security Misconfiguration",
+  "cwe_id": "CWE-209",
+  "description": "Response body contains a stack trace or exception details.",
+  "remediation": "Disable detailed error pages in production.",
+  "match": {
+    "body_contains": [
+      "Traceback (most recent call last)",
+      "Exception in thread",
+      "at System."
+    ]
+  }
+}

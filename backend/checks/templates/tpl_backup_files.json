@@ -1,0 +1,22 @@
+{
+  "id": "tpl_backup_files",
+  "name": "Backup or Archive Files Exposed",
+  "type": "passive",
+  "severity": "Medium",
+  "owasp_category": "A05:2021 - Security Misconfiguration",
+  "cwe_id": "CWE-530",
+  "description": "Response returned a raw ZIP archive signature (PK\\x03\\x04) on a web-accessible endpoint, indicating a potentially exposed backup archive.",
+  "remediation": "Remove backup files from the web root and block access to .bak, .old, .zip, .tar.gz.",
+  "match": {
+    "status_codes": [
+      200
+    ],
+    "body_contains": [
+      "PK\u0003\u0004"
+    ],
+    "exclude_body_contains": [
+      "<html",
+      "<!doctype"
+    ]
+  }
+}

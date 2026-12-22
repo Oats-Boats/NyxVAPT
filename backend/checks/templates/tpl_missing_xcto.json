@@ -1,0 +1,15 @@
+{
+  "id": "tpl_missing_xcto",
+  "name": "Missing X-Content-Type-Options",
+  "type": "passive",
+  "severity": "Low",
+  "owasp_category": "A05:2021 - Security Misconfiguration",
+  "cwe_id": "CWE-693",
+  "description": "X-Content-Type-Options header is absent.",
+  "remediation": "Add X-Content-Type-Options: nosniff.",
+  "match": {
+    "header_missing": [
+      "x-content-type-options"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "tpl_aws_keys",
+  "name": "AWS Key Pattern in Response",
+  "type": "passive",
+  "severity": "Critical",
+  "owasp_category": "A02:2021 - Cryptographic Failures",
+  "cwe_id": "CWE-798",
+  "description": "Response contains patterns resembling AWS access keys.",
+  "remediation": "Remove credentials from responses and rotate any exposed keys.",
+  "match": {
+    "body_regex": "AKIA[0-9A-Z]{16}"
+  }
+}
