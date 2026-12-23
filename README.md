@@ -4,7 +4,8 @@
 
 Template-driven scanning · Visual attack surface · Evidence vault · Local LLM intelligence
 
-> **Naming note:** The workbench was originally called **AegisVAPT** during early development. You may still see references to “Aegis” or `aegis_vapt` in the code, database filenames, and comments. These are historical remnants and do not affect functionality. The project is now known as **NyxVAPT**.
+> **Naming note**  
+> The workbench was originally called **AegisVAPT** during early development. You may still see references to “Aegis” or `aegis_vapt` in the code, database filenames, and comments. These are historical remnants and do not affect functionality. The project is now known as **NyxVAPT**.
 
 ![NyxVAPT](docs/images/hero.png)
 
